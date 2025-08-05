@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">dsamobileapp</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="ready_to_learn_and_code_question">Ready to Learn and Code?</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login_with_github">Login with GitHub</string>
+    <string name="login_with_google">Login with Google</string>
+    <string name="new_to_dsarena">New to DSArena?</string>
+    <string name="or">OR</string>
+    <string name="profile_image">Profile Image</string>
+    <string name="edit">Edit</string>
+    <string name="learning_progress">Learning Progress</string>
+    <string name="xp_progress">XP Progress</string>
+    <string name="view_full_profile">View Full Profile</string>
+    <string name="earn_more_xp">Earn More XP</string>
+    <string name="logo">logo</string>
+</resources>
